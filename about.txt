@@ -1,0 +1,5 @@
+const [score, updScore]=useState(0);
+
+score - variable 
+updScore - function that works on score
+0 - initial value
